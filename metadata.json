@@ -1,0 +1,6 @@
+{
+  "name": "To'rtko'l Davomat",
+  "description": "To'rtko'l tumani hokimiyati uchun maxsus geofence va Face ID biometrik davomat nazorati tizimi.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
